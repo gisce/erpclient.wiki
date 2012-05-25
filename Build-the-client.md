@@ -1,0 +1,10 @@
+* Installing Python 2.7.3: http://python.org/ftp/python/2.7.3/python-2.7.3.msi
+
+* Installing pygtk all in one: http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.24/pygtk-all-in-one-2.24.0.win32-py2.7.msi (be sure to check all the packages to install)
+* Installing pywin32: http://sourceforge.net/projects/pywin32/files/pywin32/Build%20217/pywin32-217.win32-py2.7.exe/download
+* Installing pytz: http://sourceforge.net/projects/pytz/files/pytz/2006p/pytz-2006p.zip/download
+  Descomprimir i execute python setup.py bdist_win32
+* Installing mx.Datetime: http://www.egenix.com/products/python/mxBase/
+
+
+* Installing py2exe: http://sourceforge.net/projects/py2exe/files/py2exe/0.6.9/py2exe-0.6.9.win32-py2.7.exe/download
