@@ -6,5 +6,6 @@
   Descomprimir i execute python setup.py bdist_win32
 * Installing mx.Datetime: http://www.egenix.com/products/python/mxBase/
 * Installing matplotlib: http://sourceforge.net/projects/matplotlib/files/matplotlib/matplotlib-1.1.0/matplotlib-1.1.0.win32-py2.7.exe/download
+* Installing numpy: http://sourceforge.net/projects/numpy/files/NumPy/1.6.2/numpy-1.6.2-win32-superpack-python2.7.exe/download
 
 * Installing py2exe: http://sourceforge.net/projects/py2exe/files/py2exe/0.6.9/py2exe-0.6.9.win32-py2.7.exe/download
