@@ -1,6 +1,8 @@
 * Installing Python
   * 2.7.3: http://python.org/ftp/python/2.7.3/python-2.7.3.msi
   * 2.7.5: http://python.org/ftp/python/2.7.5/python-2.7.5.msi
+* Installing setuptools
+  * 0.6c11
 * Installing pygtk all in one:
   * 2.24.2: http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.24/pygtk-all-in-one-2.24.2.win32-py2.7.msi (be sure to check all the packages to install)
 * Installing pywin32:
