@@ -1,3 +1,5 @@
+[Original dependencies](http://bazaar.launchpad.net/~openerp/openerp/win-installer-trunk/view/head:/doc/INSTALL)
+
 * Installing [Python](http://python.org/ftp/python)
   * 2.7.3: http://python.org/ftp/python/2.7.3/python-2.7.3.msi
   * 2.7.5: http://python.org/ftp/python/2.7.5/python-2.7.5.msi
